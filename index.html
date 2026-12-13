@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08070c">
+  <meta name="description" content="Pokémon Verse — explore Pokémon cards in a cinematic battle arena.">
+  <title>POKÉMON VERSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Pokémon Verse home">
+      <span class="brand-mark">PV</span>
+      <span>POKÉMON <span class="brand-light">VERSE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#top">ARCHIVE</a>
+      <a href="#roster">CREATURES</a>
+      <a href="#types">TYPES</a>
+    </nav>
+    
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="battle-arena" aria-hidden="true">
+        <div class="arena-beam arena-beam-left"></div>
+        <div class="arena-beam arena-beam-right"></div>
+        <div class="arena-bowl">
+          <div class="arena-seats"></div>
+          <div class="arena-floor">
+            <div class="arena-center"></div>
+            <div class="arena-ring"></div>
+          </div>
+        </div>
+        <div class="arena-label">POKÉMON BATTLE ARENA <span>FIELD 01 // READY</span></div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> CREATURE ARCHIVE </p>
+        <h1>POKÉMON<br><span>VERSE</span></h1>
+        <p class="hero-subtitle">ICONIC CREATURES. ELECTRIC PERSONALITIES.</p>
+        <a class="action-button" href="#roster"><span>OPEN THE ARCHIVE</span><i>↓</i></a>
+      </div>
+      <div class="hero-stats">
+        <div><b>18</b><span>FEATURED</span></div>
+        <div><b>18</b><span>TYPES</span></div>
+      </div>
+      <div class="hero-coordinate">PV-01 / BATTLE ARENA</div>
+    </section>
+
+    <section class="roster" id="roster">
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow red">CREATURE ARCHIVE</p>
+          <h2>CHOOSE YOUR<br><span>CHAMPION.</span></h2>
+        </div>
+    
+      </div>
+      <div class="pokemon-grid">
+        <article class="pokemon-card" style="--accent:#72d572">
+          <span class="card-number">#0001</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png" alt="Bulbasaur"></div>
+          <div class="card-info"><h3 class="card-name">Bulbasaur</h3><div class="card-types"><span class="type-pill" style="--pill:#72d572">Grass</span><span class="type-pill" style="--pill:#bd78c9">Poison</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#ff5a36">
+          <span class="card-number">#0004</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png" alt="Charmander"></div>
+          <div class="card-info"><h3 class="card-name">Charmander</h3><div class="card-types"><span class="type-pill" style="--pill:#ff5a36">Fire</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#55aaff">
+          <span class="card-number">#0007</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png" alt="Squirtle"></div>
+          <div class="card-info"><h3 class="card-name">Squirtle</h3><div class="card-types"><span class="type-pill" style="--pill:#55aaff">Water</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#ffd21f">
+          <span class="card-number">#0025</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pikachu"></div>
+          <div class="card-info"><h3 class="card-name">Pikachu</h3><div class="card-types"><span class="type-pill" style="--pill:#ffd21f">Electric</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#ff5a36">
+          <span class="card-number">#0059</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png" alt="Arcanine"></div>
+          <div class="card-info"><h3 class="card-name">Arcanine</h3><div class="card-types"><span class="type-pill" style="--pill:#ff5a36">Fire</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#7d79c8">
+          <span class="card-number">#0094</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" alt="Gengar"></div>
+          <div class="card-info"><h3 class="card-name">Gengar</h3><div class="card-types"><span class="type-pill" style="--pill:#7d79c8">Ghost</span><span class="type-pill" style="--pill:#bd78c9">Poison</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#55aaff">
+          <span class="card-number">#0131</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png" alt="Lapras"></div>
+          <div class="card-info"><h3 class="card-name">Lapras</h3><div class="card-types"><span class="type-pill" style="--pill:#55aaff">Water</span><span class="type-pill" style="--pill:#71dfe7">Ice</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#b7b7a8">
+          <span class="card-number">#0133</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png" alt="Eevee"></div>
+          <div class="card-info"><h3 class="card-name">Eevee</h3><div class="card-types"><span class="type-pill" style="--pill:#b7b7a8">Normal</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#78645a">
+          <span class="card-number">#0143</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png" alt="Snorlax"></div>
+          <div class="card-info"><h3 class="card-name">Snorlax</h3><div class="card-types"><span class="type-pill" style="--pill:#b7b7a8">Normal</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#7a63ff">
+          <span class="card-number">#0149</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png" alt="Dragonite"></div>
+          <div class="card-info"><h3 class="card-name">Dragonite</h3><div class="card-types"><span class="type-pill" style="--pill:#7a63ff">Dragon</span><span class="type-pill" style="--pill:#91a7ef">Flying</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#bd78c9">
+          <span class="card-number">#0150</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png" alt="Mewtwo"></div>
+          <div class="card-info"><h3 class="card-name">Mewtwo</h3><div class="card-types"><span class="type-pill" style="--pill:#ff6e96">Psychic</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#78645a">
+          <span class="card-number">#0197</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png" alt="Umbreon"></div>
+          <div class="card-info"><h3 class="card-name">Umbreon</h3><div class="card-types"><span class="type-pill" style="--pill:#78645a">Dark</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#ff6e96">
+          <span class="card-number">#0282</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/282.png" alt="Gardevoir"></div>
+          <div class="card-info"><h3 class="card-name">Gardevoir</h3><div class="card-types"><span class="type-pill" style="--pill:#ff6e96">Psychic</span><span class="type-pill" style="--pill:#ef91dd">Fairy</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#7a63ff">
+          <span class="card-number">#0384</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png" alt="Rayquaza"></div>
+          <div class="card-info"><h3 class="card-name">Rayquaza</h3><div class="card-types"><span class="type-pill" style="--pill:#7a63ff">Dragon</span><span class="type-pill" style="--pill:#91a7ef">Flying</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#d94c55">
+          <span class="card-number">#0448</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png" alt="Lucario"></div>
+          <div class="card-info"><h3 class="card-name">Lucario</h3><div class="card-types"><span class="type-pill" style="--pill:#d94c55">Fighting</span><span class="type-pill" style="--pill:#aaaac5">Steel</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#55aaff">
+          <span class="card-number">#0658</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png" alt="Greninja"></div>
+          <div class="card-info"><h3 class="card-name">Greninja</h3><div class="card-types"><span class="type-pill" style="--pill:#55aaff">Water</span><span class="type-pill" style="--pill:#78645a">Dark</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#ef91dd">
+          <span class="card-number">#0700</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png" alt="Sylveon"></div>
+          <div class="card-info"><h3 class="card-name">Sylveon</h3><div class="card-types"><span class="type-pill" style="--pill:#ef91dd">Fairy</span></div></div>
+        </article>
+        <article class="pokemon-card" style="--accent:#ff5a36">
+          <span class="card-number">#0006</span>
+          <div class="card-art"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png" alt="Charizard"></div>
+          <div class="card-info"><h3 class="card-name">Charizard</h3><div class="card-types"><span class="type-pill" style="--pill:#ff5a36">Fire</span><span class="type-pill" style="--pill:#91a7ef">Flying</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="type-section" id="types">
+      <p class="eyebrow red">BATTLE COMPENDIUM</p>
+      <h2>18 ELEMENTS.<br><span>INFINITE COMBINATIONS.</span></h2>
+      <div class="type-marquee" aria-hidden="true">NORMAL // FIRE // WATER // ELECTRIC // GRASS // ICE // FIGHTING // POISON // GROUND // FLYING // PSYCHIC // BUG // ROCK // GHOST // DRAGON // DARK // STEEL // FAIRY //</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">PV</span><span>POKÉMON <span class="brand-light">VERSE</span></span></a>
+    <p>A static fan-made showcase. All rights reserved. 2026</p>
+    <a href="#top" class="back-top">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>
