@@ -1,0 +1,37 @@
+
+name: Pokémon Verse CI
+
+on:
+  pull_request:
+    branches:
+      - develop
+  push:
+    branches:
+      - develop
+
+jobs:
+  build:
+    name: Check Website
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Check HTML File
+        run: |
+          test -f index.html
+          echo "index.html exists!"
+
+      - name: Check HTML Syntax
+        run: |
+          npx --yes htmlhint "**/*.html"
+
+      - name: Check CSS Files
+        run: |
+          find . -name "*.css" -not -path "./.git/*" | grep -q .
+          echo "CSS files found!"
+
+      - name: Check Git Whitespace
+        run: |
+          git diff --check
